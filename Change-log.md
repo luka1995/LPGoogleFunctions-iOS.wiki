@@ -1,3 +1,11 @@
+**Version 1.0.4** @ 27.10.2013
+
+- Fixed Static Map Image function.
+
+**Version 1.0.3**
+
+- Small fixes.
+
 **Version 1.0.2** @ 23.08.2013
 
 - Added country restriction for autocomplete service.
