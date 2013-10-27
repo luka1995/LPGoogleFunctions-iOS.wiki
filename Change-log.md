@@ -1,3 +1,7 @@
+**Version 1.0.5** @ 27.10.2013
+
+- Fixed Examples
+
 **Version 1.0.4** @ 27.10.2013
 
 - Fixed Static Map Image function.
