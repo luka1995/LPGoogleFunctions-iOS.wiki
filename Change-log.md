@@ -1,3 +1,7 @@
+**Version 1.0.6** @ 30.04.2013
+
+- Small fixes
+
 **Version 1.0.5** @ 27.10.2013
 
 - Fixed Examples
