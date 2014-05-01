@@ -1,4 +1,4 @@
-**Version 1.0.6** @ 1.05.2013
+**Version 1.0.7** @ 1.05.2013
 
 - New Examples
 
