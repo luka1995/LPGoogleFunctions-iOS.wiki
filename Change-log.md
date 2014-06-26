@@ -1,6 +1,6 @@
-**Version 1.0.7** @ 1.05.2013
+**Version 1.1.0** @ 26.06.2014
 
-- New Examples
+- Removed AFNetworking 2.0, back to 1.0.6, but 1.1.0. Fixed
 
 **Version 1.0.6** @ 30.04.2013
 
