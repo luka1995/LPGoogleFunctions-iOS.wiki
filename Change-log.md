@@ -1,3 +1,7 @@
+**Version 1.2.0** @ 26.06.2014
+
+- Support AFNetworking 2.0
+
 **Version 1.1.0** @ 26.06.2014
 
 - Removed AFNetworking 2.0, back to 1.0.6, but 1.1.0. Fixed
