@@ -1,3 +1,7 @@
+**Version 1.2.1** @ 14.07.2014
+
+- Added distance matrix service
+
 **Version 1.2.0** @ 26.06.2014
 
 - Support AFNetworking 2.0
