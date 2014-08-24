@@ -1,3 +1,7 @@
+Version 1.2.2 @ 24.08.2014
+
+Small update
+
 **Version 1.2.1** @ 14.07.2014
 
 - Added distance matrix service
