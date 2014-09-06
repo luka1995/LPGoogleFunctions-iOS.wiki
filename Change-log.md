@@ -1,4 +1,4 @@
-**Version 1.2.2 @ 24.08.2014
+**Version 1.2.2** @ 24.08.2014
 
 - Small update
 
