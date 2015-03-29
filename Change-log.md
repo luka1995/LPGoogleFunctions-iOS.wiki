@@ -1,3 +1,7 @@
+**Version 1.2.3** @ 17.03.2015
+
+- Parameter fix
+
 **Version 1.2.2** @ 24.08.2014
 
 - Small update
